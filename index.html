@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yogashri Prabukumar | Student</title>
+
+  <!-- Fonts matching the photo: Playfair Display (bold serif headings) + Poppins (clean body & italic role) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Playfair+Display:wght@700&family=Poppins:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
+  
+  
+  
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="collage">
+    <!-- Decorative floating shapes -->
+    <div class="decorations" aria-hidden="true">
+      <!-- Sparkle (top-left) -->
+      <svg class="deco deco-1" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 1L14.5 9.5L23 12L14.5 14.5L12 23L9.5 14.5L1 12L9.5 9.5Z"/>
+      </svg>
+
+      <!-- Lightning bolt (top-right) -->
+      <svg class="deco deco-2" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/>
+      </svg>
+
+      <!-- Code brackets </> (mid-left) -->
+      <span class="deco deco-text deco-3">&lt;/&gt;</span>
+
+      <!-- Small sparkle (upper-right) -->
+      <svg class="deco deco-4" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 2L14 10L22 12L14 14L12 22L10 14L2 12L10 10Z"/>
+      </svg>
+
+      <!-- Curly braces { } (mid-right) -->
+      <span class="deco deco-text deco-5">{ }</span>
+
+      <!-- Lightning bolt (bottom-left) -->
+      <svg class="deco deco-6" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/>
+      </svg>
+
+      <!-- Sparkle (bottom-right) -->
+      <svg class="deco deco-7" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 1L14.5 9.5L23 12L14.5 14.5L12 23L9.5 14.5L1 12L9.5 9.5Z"/>
+      </svg>
+
+      <!-- Tech terminal prompt >_ (bottom-center-right) -->
+      <span class="deco deco-text deco-8">&gt;_</span>
+    </div>
+
+    <!-- 1. MAIN PROFILE CARD (Top-Left) -->
+    <section class="card card-profile">
+      <img class="photo" src="image.png" alt="">
+      <div class="profile-body">
+        <span class="v-line v-line-seam"></span>
+        <h1>Yogashri</h1>
+        <h1>Prabukumar</h1>
+        
+        <p class="role">CSE Student</p> 
+      
+        <ul class="contact-inline">
+          <li><a href="mailto:yogashriprabukumar@gmail.com">yogashriprabukumar@gmail.com</a></li>
+          <li>LinkedIn: <a href="https://www.linkedin.com/in/yogashri-prabukumar-0b1a4b1b6/" target="_blank">Yogashri Prabukumar</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT ME CARD (Top-Right, overlapping photo edge) -->
+    <section class="card card-about" id="about">
+      <div class="red-band"></div>
+      <div class="about-body">
+        <h2>About Me</h2>
+        <p>I am a CSE student exploring software development and web technologies, focused on building functional applications and strengthening my programming and problem-solving skills.</p>
+      </div>
+      <span class="v-line v-line-bottom"></span>
+    </section>
+
+    <!-- 3. EDUCATION & SKILLS CARD (Mid/Bottom-Right) -->
+    <section class="card card-edu-skills">
+      <div class="block" id="education">
+        <h2>Education</h2>
+        <ul class="entry-list">
+          <li>
+            <strong>Ongoing Bachelor's Degree in CSE</strong>
+            <span>Amrita Vishwa Vidyapeetham (2026 - 2030)</span>
+          </li>
+          <li>
+            <strong>Higher Secondary</strong>
+            <span>Siddharth Village School (2024 - 2026)</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="block" id="skills">
+        <h2>Skills</h2>
+        <ul class="bullets">
+          <li>Programming</li>
+          <li>Visual Design</li>
+          <li>Collaborative Problem Solving</li>
+          <li>Communication</li>
+          <li>SQL</li>
+          <li>AI Prompting</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 4. CONTACT ME & FOLLOW ME CARD (Bottom-Left) -->
+    <section class="card card-contact" id="follow">
+      <span class="v-line v-line-top"></span>
+
+      <div class="contact-group">
+        <h2>Contact Me</h2>
+        <p><a href="mailto:yogashriprabukumar@gmail.com">yogashriprabukumar@gmail.com</a></p>
+      </div>
+
+      <div class="contact-group">
+        <h2>Follow Me</h2>
+        <p><a href="https://www.linkedin.com/in/yogashri-prabukumar-0b1a4b1b6/" target="_blank">LinkedIn: Yogashri Prabukumar</a></p>
+      </div>
+
+      <div class="red-band red-band-bottom"></div>
+    </section>
+
+    <!-- 5. PROJECTS & HOBBIES CARD (Bottom-Center, overlapping profile card) -->
+    <section class="card card-projects" id="projects">
+      <div class="center-block">
+        <h2>Projects</h2>
+        <ul class="project-list">
+          <li>
+            <strong>Project One</strong>
+            <span>Hospital management system</span>
+          </li>
+          <li>
+            <strong>Project Two</strong>
+            <span>Smart Parking Lot Occupancy Tracker (Team Project)</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="center-block hobbies-block" id="hobbies">
+        <h2>Hobbies</h2>
+        <ul class="hobbies-list">
+          <li>Solving Crosswords</li>
+          <li>Autoethnography</li>
+          <li>Music</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+</body>
+</html>
